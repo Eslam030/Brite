@@ -1,0 +1,25 @@
+{
+  "data" : [
+    {
+      "id" : 1,
+      "name" : "Alice Johnson",
+      "email" : "test@test.com",
+      "company_id" : 1,
+      "joining_date" : "2022-01-15"
+    },
+    {
+      "id" : 2,
+      "name" : "Alice Johnson",
+      "email" : "test@te3st.com",
+      "company_id" : 1,
+      "joining_date" : "2022-01-15"
+    },
+    {
+      "id": 3,
+      "name": "Eslam Smith",
+      "email": "test450@test.com",
+      "company_id": 1,
+      "joining_date": "2023-03-22"
+    }
+  ]
+}
