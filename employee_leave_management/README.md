@@ -14,6 +14,7 @@ To install this module, follow these steps:
   python manage.py migrate
   ```
 - make sure that the `.env` file is created and has all the needed variables.
+- `.env` file should be in the root directory of the project.
 - Start the development server:
   ```
   python manage.py runserver
@@ -50,3 +51,9 @@ To install this module, follow these steps:
   - use celery for enqueuing the email sending tasks
   - use celery also in the sync employee process
   - After the sync process is done send a summary email and a notification with real time to the user who triggered the sync.
+
+- Async Implementation 
+  - Threading is used for handling the async employee sync process also we can use celery for this 
+  - Why didn't use the async functions ? 
+    - Because Django ORM does not fully support async operations yet.
+    - Authentication classes like JWT also do not support async operations.
